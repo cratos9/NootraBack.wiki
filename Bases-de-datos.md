@@ -16,9 +16,9 @@ Nootra cuenta con ocho microservicios:
 
 | Microservicio | Responsabilidad | Base de datos |
 |---|---|---|
-| AuthService | Usuarios y autenticación | Configurada independientemente |
+| AuthService | Usuarios y autenticación | `nootra_auth` |
 | BookService | Libros, notas y archivos adjuntos | `nootra_books` |
-| IAService | Conversaciones y mensajes de IA | Configurada independientemente |
+| IAService | Conversaciones y mensajes de IA | `nootra_ia` |
 | MensajeService | Contactos, conversaciones y mensajes | `nootra_messages` |
 | FastNotesService | Notas rápidas personales | `nootra_fastnotes` |
 | TaskService | Tareas y pendientes | `nootra_tasks` |
