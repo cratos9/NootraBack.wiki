@@ -92,6 +92,8 @@ Los cambios estructurales deben mantenerse mediante revisiones de Alembic, evita
 
 ## 6. Base de datos de IAService
 
+**Nombre:** `nootra_ia`
+
 IAService administra la información necesaria para conservar las conversaciones de los usuarios con el proveedor de inteligencia artificial.
 
 Su persistencia utiliza PostgreSQL y SQLAlchemy.
