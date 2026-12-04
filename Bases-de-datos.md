@@ -27,8 +27,6 @@ Nootra cuenta con ocho microservicios:
 
 Cada servicio utiliza su propia cadena de conexión y administra sus operaciones de persistencia de manera independiente.
 
-Los nombres de las bases de datos de AuthService e IAService deben consultarse en sus respectivas configuraciones de conexión.
-
 ## 3. Responsabilidad de los microservicios
 
 La separación de bases de datos implica que cada servicio es responsable de sus propios registros.
